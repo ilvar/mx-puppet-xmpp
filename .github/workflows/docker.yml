@@ -82,7 +82,7 @@ jobs:
           cache-to: type=gha,mode=max,scope=release
 
       - name: Install cosign
-        uses: sigstore/cosign-installer@v4.1.3
+        uses: sigstore/cosign-installer@v4.1.4
 
       - name: Sign image
         env:
